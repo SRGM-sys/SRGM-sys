@@ -10,8 +10,8 @@
 ---
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=SRGM-sys&show_icons=true&hide_border=true&bg_color=232333&title_color=ff4da6&icon_color=ff9e44&ring_color=ff9e44&text_color=e2e8f0&count_private=true" alt="SRGM-sys GitHub Stats" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=SRGM-sys&hide_border=true&background=232333&stroke=ff4da6&ring=ff9e44&fire=ff4da6&currStreakLabel=ff9e44&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" alt="GitHub Streak" />
+  <img width="47.5%" src="https://github-readme-stats.vercel.app/api?username=SRGM-sys&show_icons=true&hide_border=true&bg_color=232333&title_color=ff4da6&icon_color=ff9e44&ring_color=ff9e44&text_color=e2e8f0&count_private=true" alt="SRGM-sys GitHub Stats" />
+  <img width="50.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=SRGM-sys&hide_border=true&background=232333&stroke=ff4da6&ring=ff9e44&fire=ff4da6&currStreakLabel=ff9e44&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" alt="GitHub Streak" />
 </div>
 
 ---
